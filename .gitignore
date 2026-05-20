@@ -1,0 +1,17 @@
+.venv/
+.idea/
+
+__pycache__/
+
+.env
+
+chat_logs.csv
+decision_log.json
+
+vector/
+chroma/
+*.sqlite3
+
+*.db
+
+.ipynb_checkpoints
